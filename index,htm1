@@ -1,0 +1,13 @@
+i<!DOCTYPE html>
+<html>
+<head>
+<title>شات حماد</title>
+</head>
+<body>
+<h1>أهلاً بك في شات حماد</h1>
+
+<input type="text" placeholder="اكتب رسالتك">
+<button>إرسال</button>
+
+</body>
+</html>nd
